@@ -1,0 +1,11 @@
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+
+# 其他常见忽略
+__pycache__/
+*.pyc
+alarm_env/
+.vscode/
+.idea/
